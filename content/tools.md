@@ -67,6 +67,24 @@
     </div>
   </div>
 
+  <div class="col-lg-6">
+    <div class="card h-100">
+      <div class="card-img-top card-header">
+        <img src="/images/tools/modelscript.png" style="height: 80px; margin: auto;">
+      </div>
+      <div class="card-body">
+        <h5 class="card-title">ModelScript</h5>
+        <div class="mb-2"><small>by Mohamad Omar Nachawati (omar@modelscript.org)</small></div>
+        <p class="card-text mt-2">ModelScript is an open-source (AGPL-3.0) WebAssembly compiler, simulator, and verification toolchain for Modelica and multi-domain engineering models. It features a native WebAssembly GLR parser, incremental workspace indexing, 300+ static Modelica lint rules, direct DAE flattening, and continuous/hybrid simulation (SUNDIALS CVODE/IDA, DOPRI5, and Runge-Kutta solvers), together with FMI 2.0/3.0 FMU import and export, SSP packaging, and C99 code generation. Because the compiler and solvers run directly in WebAssembly, the same engine powers a zero-install browser editor and Studio IDE (with auto-laid-out schematics, plots, 3D WebGL views, and equation-level debugging), a VS Code extension, a headless CLI (<code>msx</code>), an LSP server, and an MCP server for AI-assisted workflows. ModelScript also supports cross-domain modeling and formal verification alongside formats such as SysML v2, STEP, SPICE, URDF, and PSS/E & PSCAD power-grid models.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://modelscript.org/" class="btn btn-primary"><i class="fa-solid fa-arrow-right me-1"></i> Website</a>
+        <a href="https://github.com/modelscript/modelscript" class="btn btn-primary ms-2"><i class="fa-brands fa-github me-1"></i> GitHub</a>
+        <a href="https://modelscript.net/editor" class="btn btn-primary ms-2"><i class="fa-solid fa-play me-1"></i> Try Online</a>
+      </div>
+    </div>
+  </div>
+
 </div>
 {{< /rawhtml >}}
 
